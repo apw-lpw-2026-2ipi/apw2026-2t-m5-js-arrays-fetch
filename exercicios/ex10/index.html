@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ex10 — Mini-app Fetch + DOM</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; background: #f8fafc; }
+    h1 { color: #1e40af; }
+    .controles { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    #busca { flex: 1; min-width: 200px; padding: 0.5rem 0.85rem; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; }
+    button { padding: 0.5rem 1.25rem; background: #1e40af; color: white; border: none; border-radius: 6px; cursor: pointer; }
+    #status { padding: 0.65rem 1rem; border-radius: 8px; background: #eff6ff; color: #1e40af; margin-bottom: 1rem; font-size: 0.9rem; }
+    #status.erro { background: #fef2f2; color: #b91c1c; }
+    #grid-especies { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; }
+    .card { background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1rem; }
+    .card h3 { margin: 0 0 0.5rem; font-size: 0.95rem; color: #1e40af; }
+    .card p { margin: 0; font-size: 0.85rem; color: #6b7280; line-height: 1.5; }
+    .spinner { display: none; text-align: center; padding: 2rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>🌊 Observatório Ambiental de Aracruz</h1>
+  <div class="controles">
+    <input type="text" id="busca" placeholder="🔍 Filtrar registros...">
+    <button id="btn-buscar">Buscar Dados</button>
+  </div>
+  <div id="status">Clique em "Buscar Dados" para carregar os registros.</div>
+  <div class="spinner" id="spinner">⏳ Carregando dados...</div>
+  <div id="grid-especies"></div>
+  <script src="script.js"></script>
+</body>
+</html>

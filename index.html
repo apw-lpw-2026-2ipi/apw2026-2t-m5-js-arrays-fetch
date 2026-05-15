@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VivaAracruz — Portal de Eventos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="header-conteudo">
+        <h1>🎭 VivaAracruz</h1>
+        <p class="subtitulo">Portal de Eventos e Cultura</p>
+      </div>
+      <button id="btn-atualizar">Atualizar</button>
+    </header>
+
+    <!-- Destaques -->
+    <section class="secao-destaques">
+      <h2>Em destaque</h2>
+      <div id="destaques" class="grid-destaques">
+        <p class="placeholder">Carregando destaques...</p>
+      </div>
+    </section>
+
+    <!-- Busca e filtro -->
+    <section class="secao-busca">
+      <input type="text" id="busca" placeholder="🔍 Buscar eventos por nome ou categoria...">
+    </section>
+
+    <!-- Status da requisição -->
+    <div id="status" class="status-carregando">Carregando eventos...</div>
+
+    <!-- Grid de eventos -->
+    <section class="secao-eventos">
+      <div id="grid-eventos" class="grid-eventos"></div>
+    </section>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

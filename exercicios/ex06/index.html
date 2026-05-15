@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ex06 — try/catch com fetch</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    .btns { display: flex; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
+    button { padding: 0.5rem 1.25rem; border: none; border-radius: 6px; cursor: pointer; color: white; }
+    .btn-ok { background: #1e40af; }
+    .btn-erro { background: #dc2626; }
+    #conteudo { padding: 1rem; border-radius: 8px; min-height: 80px; }
+    .carregando { background: #eff6ff; color: #1e40af; }
+    .sucesso { background: #f0fdf4; border: 1px solid #bbf7d0; }
+    .erro { background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; }
+    .dados { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+    .dados li { padding: 0.6rem; background: white; border-radius: 6px; border: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <h1>Prefeitura de Aracruz — Serviços Online</h1>
+  <div class="btns">
+    <button class="btn-ok" id="btn-buscar">Buscar Dados (funciona)</button>
+    <button class="btn-erro" id="btn-erro">Simular Erro de Rede</button>
+  </div>
+  <div id="conteudo" class="carregando">Clique em um botão para buscar dados.</div>
+  <script src="script.js"></script>
+</body>
+</html>

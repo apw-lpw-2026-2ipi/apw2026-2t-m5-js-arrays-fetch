@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ex07 — sort e métodos avançados</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    h2 { color: #1e40af; margin: 1.5rem 0 0.5rem; }
+    .btns { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    button { padding: 0.4rem 0.9rem; background: #1e40af; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 0.875rem; }
+    #lista-imoveis { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+    .imovel { display: flex; justify-content: space-between; padding: 0.75rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+    .preco { font-weight: bold; color: #16a34a; }
+    #verificacoes { padding: 1rem; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; line-height: 2; }
+  </style>
+</head>
+<body>
+  <h1>Costa do Sol — Imóveis</h1>
+  <div class="btns">
+    <button id="btn-menor">Ordenar: menor preço</button>
+    <button id="btn-maior">Ordenar: maior preço</button>
+    <button id="btn-az">Ordenar: A-Z</button>
+  </div>
+  <ul id="lista-imoveis"></ul>
+  <h2>Verificações (some, every, includes)</h2>
+  <div id="verificacoes">...</div>
+  <script src="script.js"></script>
+</body>
+</html>

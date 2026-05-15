@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ex09 — Filtro e busca em tempo real</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    #busca { width: 100%; padding: 0.65rem 1rem; font-size: 1rem; border: 2px solid #e2e8f0; border-radius: 8px; margin-bottom: 1rem; box-sizing: border-box; }
+    #busca:focus { outline: none; border-color: #1e40af; }
+    #contagem { color: #6b7280; margin-bottom: 0.75rem; font-size: 0.9rem; }
+    #lista-produtos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; }
+    .prod { padding: 0.9rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+    .prod strong { display: block; margin-bottom: 0.25rem; }
+    .prod .cat { font-size: 0.8rem; color: #6b7280; }
+    .sem-resultado { color: #9ca3af; font-style: italic; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Cerâmica São Marcos — Catálogo</h1>
+  <input type="text" id="busca" placeholder="🔍 Buscar produto...">
+  <p id="contagem"></p>
+  <ul id="lista-produtos"></ul>
+  <script src="script.js"></script>
+</body>
+</html>

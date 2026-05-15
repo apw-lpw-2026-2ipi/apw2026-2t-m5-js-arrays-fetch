@@ -1,0 +1,115 @@
+/* VivaAracruz — Portal de Eventos | APW 2026 M5 */
+
+:root {
+  --cor-primaria:   #7c3aed;
+  --cor-secundaria: #db2777;
+  --cor-fundo:      #faf5ff;
+  --cor-card:       #ffffff;
+  --cor-texto:      #1e1b4b;
+  --cor-muted:      #6b7280;
+  --cor-borda:      #e5e7eb;
+  --cor-sucesso:    #059669;
+  --cor-erro:       #dc2626;
+  --raio:           10px;
+  --sombra:         0 2px 8px rgba(0,0,0,0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--cor-fundo); color: var(--cor-texto); }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  color: white;
+  padding: 1.5rem 2rem;
+  border-radius: var(--raio);
+  margin-bottom: 2rem;
+}
+header h1 { font-size: 1.75rem; }
+.subtitulo { opacity: 0.85; font-size: 0.9rem; margin-top: 0.25rem; }
+#btn-atualizar {
+  padding: 0.5rem 1.25rem;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  border-radius: var(--raio);
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background 0.2s;
+}
+#btn-atualizar:hover { background: rgba(255,255,255,0.35); }
+
+/* Destaques */
+.secao-destaques { margin-bottom: 1.5rem; }
+.secao-destaques h2 { font-size: 1.1rem; color: var(--cor-muted); margin-bottom: 0.75rem; }
+.grid-destaques { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.card-destaque {
+  padding: 1.25rem;
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, #a855f7 100%);
+  color: white;
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+}
+.card-destaque .categoria { font-size: 0.75rem; opacity: 0.8; text-transform: uppercase; margin-bottom: 0.4rem; }
+.card-destaque h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.card-destaque .data { font-size: 0.85rem; opacity: 0.9; }
+
+/* Busca */
+.secao-busca { margin-bottom: 1rem; }
+#busca {
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+  transition: border-color 0.2s;
+}
+#busca:focus { outline: none; border-color: var(--cor-primaria); }
+
+/* Status */
+.status-carregando, .status-erro, .status-ok {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+.status-carregando { background: #ede9fe; color: var(--cor-primaria); }
+.status-ok  { background: #d1fae5; color: var(--cor-sucesso); }
+.status-erro { background: #fee2e2; color: var(--cor-erro); }
+
+/* Grid de eventos */
+.grid-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.card-evento {
+  background: var(--cor-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 1.25rem;
+  box-shadow: var(--sombra);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.card-evento:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.card-evento .badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  background: #ede9fe;
+  color: var(--cor-primaria);
+}
+.card-evento h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.card-evento .data-evento { font-size: 0.85rem; color: var(--cor-muted); margin-bottom: 0.5rem; }
+.card-evento .descricao { font-size: 0.85rem; color: var(--cor-muted); line-height: 1.5; }
+
+.placeholder { color: var(--cor-muted); font-style: italic; }
+.sem-resultado { grid-column: 1 / -1; text-align: center; color: var(--cor-muted); padding: 2rem; }
